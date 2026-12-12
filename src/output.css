@@ -9,13 +9,15 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-red-50: oklch(97.1% 0.013 17.38);
+    --color-red-100: oklch(93.6% 0.032 17.717);
     --color-red-500: oklch(63.7% 0.237 25.331);
-    --color-green-50: oklch(98.2% 0.018 155.826);
-    --color-blue-50: oklch(97% 0.014 254.604);
+    --color-green-100: oklch(96.2% 0.044 156.743);
+    --color-green-500: oklch(72.3% 0.219 149.579);
+    --color-blue-100: oklch(93.2% 0.032 255.585);
+    --color-blue-300: oklch(80.9% 0.105 251.813);
     --color-blue-400: oklch(70.7% 0.165 254.624);
     --color-blue-500: oklch(62.3% 0.214 259.815);
     --color-blue-600: oklch(54.6% 0.245 262.881);
-    --color-blue-700: oklch(48.8% 0.243 264.376);
     --color-slate-50: oklch(98.4% 0.003 247.858);
     --color-gray-200: oklch(92.8% 0.006 264.531);
     --color-gray-400: oklch(70.7% 0.022 261.325);
@@ -259,9 +261,6 @@
   .my-5 {
     margin-block: calc(var(--spacing) * 5);
   }
-  .my-6 {
-    margin-block: calc(var(--spacing) * 6);
-  }
   .flex {
     display: flex;
   }
@@ -292,9 +291,6 @@
   .w-1\/2 {
     width: calc(1 / 2 * 100%);
   }
-  .w-5 {
-    width: calc(var(--spacing) * 5);
-  }
   .w-10 {
     width: calc(var(--spacing) * 10);
   }
@@ -307,38 +303,11 @@
   .w-50 {
     width: calc(var(--spacing) * 50);
   }
-  .w-100 {
-    width: calc(var(--spacing) * 100);
-  }
-  .w-250 {
-    width: calc(var(--spacing) * 250);
-  }
-  .w-\[7\] {
-    width: 7;
-  }
-  .w-\[9\%\] {
-    width: 9%;
-  }
-  .w-\[9\] {
-    width: 9;
-  }
-  .w-\[70\%\] {
-    width: 70%;
-  }
-  .w-\[70\] {
-    width: 70;
-  }
   .w-\[90\%\] {
     width: 90%;
   }
-  .w-\[90\] {
-    width: 90;
-  }
   .w-\[95\%\] {
     width: 95%;
-  }
-  .w-\[full\] {
-    width: full;
   }
   .w-fit {
     width: fit-content;
@@ -363,9 +332,6 @@
   }
   .items-end {
     align-items: flex-end;
-  }
-  .justify-around {
-    justify-content: space-around;
   }
   .justify-between {
     justify-content: space-between;
@@ -407,9 +373,6 @@
   .border-x-gray-600 {
     border-inline-color: var(--color-gray-600);
   }
-  .border-x-white {
-    border-inline-color: var(--color-white);
-  }
   .border-y-black {
     border-block-color: var(--color-black);
   }
@@ -428,14 +391,11 @@
   .bg-gray-400 {
     background-color: var(--color-gray-400);
   }
-  .bg-red-50 {
-    background-color: var(--color-red-50);
-  }
-  .bg-red-500 {
-    background-color: var(--color-red-500);
-  }
   .p-3 {
     padding: calc(var(--spacing) * 3);
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
   }
   .px-2 {
     padding-inline: calc(var(--spacing) * 2);
@@ -526,17 +486,38 @@
     .hover\:cursor-pointer:hover {
       cursor: pointer;
     }
+    .hover\:bg-blue-100:hover {
+      background-color: var(--color-blue-100);
+    }
+    .hover\:bg-blue-300:hover {
+      background-color: var(--color-blue-300);
+    }
     .hover\:bg-blue-500:hover {
       background-color: var(--color-blue-500);
     }
     .hover\:bg-gray-800:hover {
       background-color: var(--color-gray-800);
     }
+    .hover\:bg-green-100:hover {
+      background-color: var(--color-green-100);
+    }
+    .hover\:bg-red-100:hover {
+      background-color: var(--color-red-100);
+    }
     .hover\:bg-slate-50:hover {
       background-color: var(--color-slate-50);
     }
+    .hover\:text-blue-400:hover {
+      color: var(--color-blue-400);
+    }
     .hover\:text-blue-500:hover {
       color: var(--color-blue-500);
+    }
+    .hover\:text-green-500:hover {
+      color: var(--color-green-500);
+    }
+    .hover\:text-red-500:hover {
+      color: var(--color-red-500);
     }
     .hover\:underline:hover {
       text-decoration-line: underline;
@@ -551,9 +532,6 @@
     }
     .md\:w-250 {
       width: calc(var(--spacing) * 250);
-    }
-    .md\:w-full {
-      width: 100%;
     }
   }
 }
