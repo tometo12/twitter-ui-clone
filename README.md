@@ -22,7 +22,7 @@ A responsive Twitter (X) clone built using **HTML, CSS, and Tailwind CSS**.
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/twitter-clone.git
+   git clone https://github.com/tometo12/twitter-ui-clone.git
    ```
 
 2. Open the project folder in VS Code.
